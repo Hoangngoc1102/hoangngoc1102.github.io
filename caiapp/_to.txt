@@ -1,0 +1,1 @@
+{"to": "swipterm-j.qk", "slugs": ["io.nekohasekai.swipterm"]}
