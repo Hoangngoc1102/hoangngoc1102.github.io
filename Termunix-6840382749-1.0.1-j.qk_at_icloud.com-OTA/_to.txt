@@ -1,1 +1,0 @@
-{"to": "Termunix", "slugs": ["com.mxt.termunix"]}
